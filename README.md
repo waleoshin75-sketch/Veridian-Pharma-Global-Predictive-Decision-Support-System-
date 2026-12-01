@@ -55,7 +55,7 @@ The data is fictional and was built with realistic quality problems, so every st
 20. [Download Model, Scaler and Features](#20-download-model-scaler-and-features)
 21. [Key Findings and Insights](#21-key-findings-and-insights)
 22. [Recommendations](#22-recommendations)
-23. [Impact](#23-impact)
+23. [Business Impact](#23business-impact)
 24. [Conclusion](#24-conclusion)
 
 ---
@@ -5285,7 +5285,7 @@ else:
 
 ---
 
-## 23. Impact
+## 23. Business Impact
 
 This section shows what the models are worth if they are used the way section 22 recommends. Every figure comes from the unseen test rows. Money figures use **example costs** (set out below), so treat them as a way to compare policies, not as a forecast of real savings.
 
